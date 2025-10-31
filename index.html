@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Майстерня тіла — запис на масаж</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <img src="IMG/logo.PNG" alt="Логотип Майстерні тіла" class="logo">
+    <h2 class="subtitle">релакс • відновлення •   баланс</h2>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main-content">
+    <h2 class="section-title">Оберіть послугу:</h2>
+    <div id="service-list" class="button-grid">
+      <button class="service-btn">Масаж всього тіла</button>
+      <button class="service-btn">Масаж спини</button>
+      <button class="service-btn">Масаж обличчя та шиї</button>
+      <button class="service-btn">Масаж ніг та стоп</button>
+      <button class="service-btn">Антицилюлітний масаж</button>
+      <button class="service-btn">Лімфодренажний масаж</button>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p class="footer-title">Майстерня тіла © 2025</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/maisternia.tila" target="_blank">
+          <img src="IMG/Instagram_logo_2022.svg.png" alt="Instagram" class="insta-logo">
+        </a>
+        <a href="tel:+380508582487" class="phone-link">+380508582487</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init({
+      publicKey: "jGELsEHCwRuO2o-bA" // 🔹 твій Public Key
+    });
+  })();
+</script>
+<script src="script.js"></script>
+</body>
+</html>
